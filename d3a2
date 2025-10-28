@@ -1,0 +1,26 @@
+<html>
+<head>
+<title> About my list </title>
+</head>
+<body>
+    <h2> unordered List </h2>
+    <ul>
+        <li> Home </li>
+        <li> About </li>
+        <li> Contact </li>
+    </ul>
+  <h2> ordered list <h2>
+      <ol> 
+        <li> Home </li>
+        <li> About </li>
+        <li> Contact </li>
+      </ol> 
+  <h2> Definition List </h2>
+     <dl>
+        <dt> Home <dt>
+            <dt> About </dt>
+            <dt> contact </dt>
+        </dl>
+    </body>
+    </html>
+
